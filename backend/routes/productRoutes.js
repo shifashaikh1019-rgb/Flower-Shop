@@ -1,6 +1,6 @@
 import express from "express";
 // import product from "../models/products";
-import product from "../models/products"
+import product from "../models/products.js"
 
 
 
